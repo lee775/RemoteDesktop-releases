@@ -1,2 +1,0 @@
-﻿# 릴레이 wss URL (앱이 자동 사용). 첫 비주석 줄만 읽음.
-wss://remotedesktop-relay.onrender.com/ws
